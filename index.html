@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%232b5cff'/%3E%3C/svg%3E">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FencingVis — Visualization of Technical and Tactical Characteristics in Fencing</title>
+<style>
+  :root { --ink:#1b1f24; --muted:#6b7280; --line:#e5e7eb; --blue:#2b5cff; --red:#e2424f; }
+  * { box-sizing: border-box; }
+  body { margin:0; padding:56px 24px 72px; background:#fafbfc; color:var(--ink);
+         font:16px/1.65 -apple-system, "Segoe UI", "Microsoft YaHei", Roboto, sans-serif; }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  h1 { font-size: 26px; line-height:1.35; margin:0 0 10px; letter-spacing:-.2px; }
+  .sub { color:var(--muted); font-size:14px; margin:0 0 4px; }
+  .authors { color:var(--muted); font-size:14px; margin:0 0 32px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:18px; }
+  a.card { display:block; text-decoration:none; color:inherit; background:#fff; border:1px solid var(--line);
+           border-radius:12px; padding:22px 22px 20px; transition:border-color .15s, box-shadow .15s, transform .15s; }
+  a.card:hover { border-color:var(--blue); box-shadow:0 6px 20px rgba(43,92,255,.10); transform:translateY(-2px); }
+  .tag { display:inline-block; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--blue); margin-bottom:10px; }
+  .card h2 { font-size:17px; margin:0 0 8px; }
+  .card p { margin:0; color:var(--muted); font-size:14px; }
+  .note { margin-top:34px; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:13px; }
+  .note code { background:#f1f3f5; padding:1px 6px; border-radius:4px; font-size:12px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Visualization of Technical and Tactical Characteristics in Fencing</h1>
+  <p class="sub">Journal of Visualization, 2018 · ChinaVis 2018 recommended paper</p>
+  <p class="authors">Mingdong Zhang · Li Chen · Xiaoru Yuan · Renpei Huang · Shuang Liu · Junhai Yong</p>
+
+  <div class="grid">
+    <a class="card" href="main2.html">
+      <span class="tag">Main view</span>
+      <h2>单场比赛分析</h2>
+      <p>左侧行动序列、中间战术流图、下方场地对剑动画与时间轴，联动的完整分析视图。</p>
+    </a>
+    <a class="card" href="MultiBouts.html">
+      <span class="tag">Comparison</span>
+      <h2>多回合对照</h2>
+      <p>把多个回合的行动序列并排放置，横向比较战术选择与得分结构。</p>
+    </a>
+    <a class="card" href="basicTactics.html">
+      <span class="tag">Demo</span>
+      <h2>基本战术动作</h2>
+      <p>六种基础战术——对攻、拉开一步、长距离进攻、防守还击、拉开还击、反还击的动画演示。</p>
+    </a>
+  </div>
+
+  <p class="note">
+    交互提示：在「单场比赛分析」里点左侧任意一行回合，场地视图会播放该回合的两人对剑动画，结束后显示结果。<br>
+    本地运行：<code>run.bat</code>（或用 <code>node server.js</code>），默认 8082 端口。
+  </p>
+</div>
+</body>
+</html>
