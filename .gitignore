@@ -46,3 +46,9 @@ Temporary Items
 # https://www.npmjs.org/doc/misc/npm-faq.html#should-i-check-my-node_modules-folder-into-git
 FencingVis/node_modules
 FencingVis/public/bower_components
+
+# 2026: the system folder was renamed to FencingVisSys
+FencingVisSys/node_modules
+FencingVisSys/.idea
+.idea/
+*.log
